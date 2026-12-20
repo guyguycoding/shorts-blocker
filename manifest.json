@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"Local Shorts Blocker","version":"1.0.0","description":"Blocks YouTube Shorts locally without telemetry.","content_scripts":[{"matches":["*://*.youtube.com/*"],"run_at":"document_start","js":["block.js"],"css":["hide.css"]}]}
